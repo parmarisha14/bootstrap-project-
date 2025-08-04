@@ -1,0 +1,44 @@
+@media (max-width: 575.98px) {
+
+  /* about me */
+    .theme {
+      padding: 50px 0px 70px;
+    }
+  
+    .col-6,
+    .col-5 {
+      width: 100%;
+      text-align: center;
+    }
+  
+    img {
+      max-width: 80%;
+    }
+
+  /* card section */
+  @media (max-width: 575.98px) {
+    .card {
+      padding: 40px 0px 60px;
+    }
+
+    .col-3 {
+      width: 100%;
+      margin-bottom: 30px;
+    }
+  }
+
+  /* package card */
+  @media (max-width: 575.98px) {
+    .package {
+      padding: 40px 0 60px;
+    }
+
+    .packages-card {
+      margin-top: -15px;
+      margin-bottom: 40px;
+      min-height: auto;
+
+    }
+
+  }
+}

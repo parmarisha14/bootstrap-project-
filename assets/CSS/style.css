@@ -1,0 +1,93 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans Condensed', sans-serif;
+}
+
+.text-success {
+    color: #87ba45 !important;
+}
+
+.bg-success {
+    background-color: #87ba45 !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* navbar */
+.navbar-toggler {
+    background-color: #C4CFDE;
+}
+
+/* Banner Section */
+.banner {
+    background-image: url(../Images/banner.jpg);
+    padding: 300px 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+    background-color: rgba(52, 61, 71, 0.9);
+}
+
+.banner a:hover,
+.text-content a:hover,
+.blog .blog-button:hover,
+.package a:hover {
+    background-color: #fff !important;
+    color: #87ba45 !important;
+    transition: 0.5s;
+    border: 1px solid #87ba45 !important;
+}
+
+/* card section */
+.service-card:hover .circle {
+    border: 4px solid #87ba45 !important;
+    background-color: #fff !important;
+    color: #87ba45 !important;
+    transition: 0.5s;
+}
+
+/* meet the team  */
+.card:hover img {
+    opacity: 0.8;
+
+}
+
+/* package section */
+.package {
+    background-image: url(../Images/price-bg.jpg);
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+    background-color: rgba(52, 61, 71, 0.7);
+    background-size: cover;
+}
+
+
+/* Blog Section */
+.blog .card-body:hover {
+    background-color: #fff !important;
+    transition: 0.5s;
+
+}
+
+.blog .card:hover {
+    box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.334);
+}
+
+/* customer card */
+.customer-face {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+/* footer */
+.social-media ul li a:hover {
+    color: #82ba45 !important;
+}
